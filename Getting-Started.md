@@ -8,9 +8,16 @@ Use the [App Creator](https://largearcade.com/apps) to bootstrap your own App in
 # GitHub Pages
 Your app runs as a GitHub page. 
 
-# Develop
+# Develop & Deploy
 
-# Deploy
+![Develop & Deploy](https://docs.google.com/drawings/d/e/2PACX-1vRuU52-M84nPpyIn8PXpEdV4H4041ZcG6r2Emz88cVIkIq1y8JM-VGhPF9D2laMTWRV1faz5PyRJSCu/pub?w=729&h=473)
+```
+yarn
+yarn start
+```
+* Install Node Modules
+* Runs Webpack Development Server
+
 ```
 yarn build
 ```
