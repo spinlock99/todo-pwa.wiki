@@ -3,10 +3,7 @@ Use the [App Creator](https://largearcade.com/apps) to bootstrap your own App in
 
 # Architecture
 
-![ToDo PWA Architecture](https://docs.google.com/drawings/d/e/2PACX-1vSthJKjL91fUtJYIkqOYLqHWv0_213sHj0GeTRX58nONaIZV8W3ow0SrlKkQ1u6YoSkyKJ_H4IyiGXV/pub?w=688&h=551)
-
-# GitHub Pages
-Your app runs as a GitHub page. 
+![ToDo PWA Architecture](https://docs.google.com/drawings/d/e/2PACX-1vSthJKjL91fUtJYIkqOYLqHWv0_213sHj0GeTRX58nONaIZV8W3ow0SrlKkQ1u6YoSkyKJ_H4IyiGXV/pub?w=688&h=551) 
 
 # Develop & Deploy
 
@@ -24,3 +21,7 @@ yarn build
 * Production Build with WebPack
 * Creates a New Git Version
 * Publish to GitHub
+
+# GitHub Pages
+Your app runs as a GitHub page.
+![GitHub Pages Settings](https://docs.google.com/drawings/d/e/2PACX-1vQ5Nk9ekt8C64fwd6HSbix0F7vZjjl7Gg52z0MP7be_BBvKwobV75r-3z5oDPS6v1fKU9GR1tNaQJ9V/pub?w=986&h=896)
