@@ -23,6 +23,10 @@ yarn start
 yarn build
 ```
 * Production Build with WebPack
+
+```
+yarn deploy
+```
 * Creates a New Git Version
 * Publish to GitHub
 
